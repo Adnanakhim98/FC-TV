@@ -1,10 +1,7 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-name="Nagorik TV" group-title="Bangla",Nagorik TV
-https://box.bbaria.net/Nagorik_TV/tracks-v1a1/mono.m3u8
-
-#EXTINF:-1 tvg-name="Channel 9" group-title="Bangla",Channel 9
-https://box.bbaria.net/Channel9/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-id="channel-s.bd" tvg-name="Channel S" group-title="Bangla",Channel S
+https://app.ncare.live/live-orgin/channels.stream/live-orgin/channels.stream/chunks.m3u8
 
 #EXTINF:-1 tvg-id="metv.bd" tvg-name="ME TV" group-title="Bangla",ME TV
 https://iptvbd.live/metv1080/1080.m3u8
